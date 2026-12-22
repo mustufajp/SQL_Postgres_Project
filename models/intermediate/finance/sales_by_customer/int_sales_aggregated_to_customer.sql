@@ -3,6 +3,9 @@ With customer_info as (
     --joining key
     customer_id,
     --info to include
+    customer_email,
+    customer_phone_number,
+    customer_post_code,
     customer_created_at,
     is_customer_email_verified,
     is_magazine_subscribed,
