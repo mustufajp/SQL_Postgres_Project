@@ -6,6 +6,8 @@ With customer_info as (
     customer_email,
     customer_phone_number,
     customer_post_code,
+    customer_first_name,
+    customer_last_name,
     customer_created_at,
     is_customer_email_verified,
     is_magazine_subscribed,
