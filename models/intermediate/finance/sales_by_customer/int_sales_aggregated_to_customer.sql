@@ -9,7 +9,7 @@ With customer_info as (
     is_agree_to_term_of_service,
     customer_gender,
     customer_date_of_birth,
-    customer_prefecture,
+    customer_prefecture
     from {{ ref('int_add_addresses_to_user_info') }}
 ),
 
