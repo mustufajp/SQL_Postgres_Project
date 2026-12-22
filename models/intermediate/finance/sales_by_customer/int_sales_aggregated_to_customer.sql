@@ -3,13 +3,18 @@ With customer_info as (
     --joining key
     customer_id,
     --info to include
+    customer_email,
+    customer_phone_number,
+    customer_post_code,
+    customer_first_name,
+    customer_last_name,
     customer_created_at,
     is_customer_email_verified,
     is_magazine_subscribed,
     is_agree_to_term_of_service,
     customer_gender,
     customer_date_of_birth,
-    customer_prefecture,
+    customer_prefecture
     from {{ ref('int_add_addresses_to_user_info') }}
 ),
 
